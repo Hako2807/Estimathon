@@ -1,0 +1,5 @@
+2
+Hva er 2 + 2?
+4.0
+How many Youtube videos have more than 1 billion views?
+347
